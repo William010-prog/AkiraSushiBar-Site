@@ -1,0 +1,121 @@
+body{
+ margin: 0px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 150px 600px 1fr;
+    grid-template-rows: 90px 1fr 160px;
+    grid-template-areas:
+        "sidebar header menu"
+        "main main main"
+        "footer footer footer";
+    height: 105vh;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background: #572020;
+    padding-left: 40px;
+    justify-content: flex-end;
+}
+.logotipo {
+    width: 90px;
+    height: 90px;
+}
+.header {
+    grid-area: header;
+    background: #572020;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;           
+    padding: 20px 50px 30px;
+}
+.menu {
+    grid-area: menu;
+    background: #572020;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    gap: 50px;
+}
+.nome {
+    font-size: 35px;                 
+    color: white;                  
+}
+
+.nome, .inicio, .sobre2, .cardapio3 {
+    font-size: 35px;                 
+    color: white;
+    text-decoration: none;                 
+}
+
+.inicio:hover, .sobre2:hover, .cardapio3:hover {                
+    color: #ecbe5b               
+}
+
+.contato4 {
+    color:white;
+    font-size: 35px;
+    width: max-content;
+    text-decoration: none; 
+}
+
+.contato4:hover{
+        color: #ecbe5b    
+}
+
+.main{
+    grid-area: main;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    background-image:url("../img/backgroundconfig.jpeg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.termos, .perfil, .idioma {
+    /* 1. O SEGREDO DO TAMANHO DA TELA: Largura e Altura */
+    width: 25%;             /* Faz cada botão ocupar 25% da largura da tela */
+    min-width: 280px;       /* Garante que em telas menores eles não esmaguem */
+    padding: 30px 20px;     /* Aumenta a altura interna do botão */
+    
+    /* 2. TIPOGRAFIA: Texto proporcional ao botão grande */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 24px;        /* Texto grande para combinar com o botão */
+    font-weight: 700;       /* Negrito bem marcado */
+    color: #333333; 
+    text-align: center;
+    
+    /* Design do Botão */
+    background-color: rgba(255, 255, 255, 0.85); 
+    border: 2px solid transparent;
+    border-radius: 50px; 
+    cursor: pointer;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15); /* Sombra um pouco maior para botões maiores */
+    transition: all 0.3s ease;
+    
+    /* Garante que o padding não quebre o tamanho do botão */
+    box-sizing: border-box; 
+}
+.texto{
+    text-decoration: none;
+}
+.ad1{
+    grid-area: ad1;
+    background: rgb(62, 83, 202);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer {
+    grid-area: footer;
+    background: #572020;
+    color: white;
+    font-size:15px;
+    text-align: center;
+}

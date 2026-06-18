@@ -1,0 +1,82 @@
+body{
+ margin: 0px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 150px 600px 1fr;
+    grid-template-rows: 90px 300px 1fr 160px;
+    grid-template-areas:
+        "sidebar header menu"
+        "main main main"
+        "main main main"
+        "footer footer footer";
+    height: 125vh;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background: #572020;
+    padding-left: 40px;
+    justify-content: flex-end;
+}
+.logotipo {
+    width: 90px;
+    height: 90px;
+}
+.header {
+    grid-area: header;
+    background: #572020;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;           
+    padding: 20px 50px 30px;
+}
+.menu {
+    grid-area: menu;
+    background: #572020;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    gap: 50px;
+}
+.nome, .inicio, .sobre2, .cardapio3 {
+    font-size: 35px;                 
+    color: white;
+    text-decoration: none;                 
+}
+
+.inicio:hover, .sobre2:hover, .cardapio3:hover {                
+    color: #ecbe5b               
+}
+
+.contato4 {
+    color:white;
+    font-size: 35px;
+    width: max-content;
+    text-decoration: none; 
+}
+
+.contato4:hover{
+        color: #ecbe5b    
+}
+
+
+.main{
+    grid-area: main;
+    background: rgb(75, 95, 206);
+    background-image: url('../img/comidaerror.png');
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+
+.footer {
+    grid-area: footer;
+    background: #572020;
+    color: white;
+    font-size:15px;
+    text-align: center;
+}

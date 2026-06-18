@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 150px 300px 1fr;
+    grid-template-rows: 90px 1fr 160px;
+    grid-template-areas:
+        "sidebar header menu"
+        "main main main"
+        "footer footer footer";
+    min-height: 100vh;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background: #572020;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logotipo {
+    width: 90px;
+    height: 90px;
+}
+.header {
+    grid-area: header;
+    background: #572020;
+    display: flex;
+    align-items: center;
+    padding: 20px 50px;
+}
+.menu {
+    grid-area: menu;
+    background: #572020;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+}
+.header h1, .menu a, .inicio {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.main {
+    grid-area: main;
+    background: white;
+    color: black;
+    padding: 20px;
+}
+
+.form-container {
+    display: flex;
+    margin-left: 130px;
+    gap: 20px;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 60%;
+}
+
+form input, form textarea {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    padding: 10px;
+    font-size: 16px;
+    background: #572020;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.imagem-sushi {
+  height: 200px;
+    width: 500px;
+    border-radius: 30px;
+
+}
+
+.footer {
+    grid-area: footer;
+    background: #572020;
+    color: white;
+    font-size: 14px;
+    text-align: center;
+    padding: 10px;
+}

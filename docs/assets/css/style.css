@@ -1,0 +1,143 @@
+body{
+ margin: 0px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 150px 600px auto 1fr;
+    grid-template-rows: 90px 270px 170px 300px 1fr;
+    grid-template-areas:
+        "sidebar header  menu menu"
+        "main main main ad1"
+        "main main main ad2"
+        'main main main ad3'
+        "footer footer footer footer";
+    height: 110vh;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background: #572020;
+    padding-left: 40px;
+    justify-content: flex-end;
+}
+.logotipo {
+    width: 90px;
+    height: 90px;
+}
+.header {
+    grid-area: header;
+    background: #572020;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;           
+    padding: 20px 50px 30px;
+}
+.menu {
+    grid-area: menu;
+    background: #572020;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    gap: 50px;
+}
+.nome, .inicio, .sobre2, .cardapio3 {
+    font-size: 35px;                 
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;                 
+}
+
+.inicio:hover, .sobre2:hover, .cardapio3:hover {                
+    color: #ecbe5b               
+}
+
+.contato4 {
+    color:white;
+    font-size: 35px;
+    width: max-content;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contato4:hover{
+        color: #ecbe5b    
+}
+
+/* imagens aaaaaaaaaaaaaa
+    imagens
+*/
+
+.imgmain {
+    border-radius: 50px;
+    max-width: 180%;
+    height: auto;
+    filter: drop-shadow(10px 10px 5px rgba(0,0,0,0.5));
+    transition: transform 0.2s ease, filter 0.2s ease;
+    cursor: pointer;
+}
+
+.imgmain:hover {
+    transform: scale(1.02);
+    filter: drop-shadow(10px 10px 10px rgba(0,0,0,0.6));
+}
+
+.img1, .img2, .img3 {
+    border-radius: 50px;
+    max-width: 80%;
+    height: auto;
+    filter: drop-shadow(10px 10px 5px rgba(0,0,0,0.5));
+    transition: transform 0.2s ease, filter 0.2s ease;
+    cursor: pointer;
+}
+
+.img1:hover, .img2:hover, .img3:hover {
+    transform: scale(1.03);
+    filter: drop-shadow(10px 10px 12px rgba(0,0,0,0.65));
+}
+/* aaaaaaaaaaaaaaaaaaaaaaaaaaaa */
+
+
+
+.main{
+    grid-area: main;
+    background: rgb(255, 229, 229);
+    color: white;
+    padding: 20px;
+    padding-top: 60px;
+    text-align: center;
+    padding-left: 70px;
+}
+
+.ad1{
+    grid-area: ad1;
+    background: rgb(255, 229, 229);
+    color: white;
+    padding-top: 60px;
+    padding-bottom: 0px;
+    text-align: center;
+}
+.ad2{
+    grid-area: ad2;
+    background: rgb(255, 229, 229);
+    color: white;
+    padding-top: 0px;
+    text-align: center;
+}
+
+.ad3{
+    grid-area: ad3;
+    background: rgb(255, 229, 229);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer {
+    grid-area: footer;
+    background: #572020;
+    color: white;
+    font-size:15px;
+    text-align: center;
+}

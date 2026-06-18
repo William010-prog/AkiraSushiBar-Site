@@ -1,0 +1,141 @@
+body{
+ margin: 0px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 150px 600px 1fr;
+    grid-template-rows: 90px 1fr 500px 160px;
+    grid-template-areas:
+        "sidebar header menu"
+        "main main main"
+        "ad1 ad1 ad1"
+        "footer footer footer";
+    height: 125vh;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background: #572020;
+    padding-left: 40px;
+    justify-content: flex-end;
+}
+.logotipo {
+    width: 90px;
+    height: 90px;
+}
+.header {
+    grid-area: header;
+    background: #572020;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;           
+    padding: 20px 50px 30px;
+}
+.menu {
+    grid-area: menu;
+    background: #572020;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    gap: 50px;
+}
+.nome, .inicio, .sobre2, .cardapio3 {
+    font-size: 35px;                 
+    color: white;
+    text-decoration: none;                 
+}
+
+.inicio:hover, .sobre2:hover, .cardapio3:hover {                
+    color: #ecbe5b               
+}
+
+.contato4 {
+    color:white;
+    font-size: 35px;
+    width: max-content;
+    text-decoration: none; 
+}
+
+.contato4:hover{
+        color: #ecbe5b    
+}
+
+
+.main{
+    grid-area: main;
+    background: rgb(255, 229, 229);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+.button{
+    background-color:rgb(226, 209, 209);
+    color: black;
+    border-radius:25px;
+    font-size: 80px;
+    border: none;
+    width: fit-content;
+    margin:100px auto;
+    transition: transform 0.15s ease;
+    margin-top:120px;
+    cursor: pointer;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.15);
+    
+}
+
+.button:hover{
+    transform: translateY(-4px);
+}
+
+.button_config{
+    text-decoration: none;
+    color:black;
+    text-align: center;
+}
+
+.ad1{
+    grid-area: ad1;
+    background-image:url("../img/hotroll1.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+.idioma{
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.buttons {
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    padding: 15px 0;
+}
+
+.pt-br, .jp, .eng {
+    color: white; 
+    background-color: #a11b1b; 
+    width: 280px; 
+    height: 250px;  
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 8px; 
+    margin: 0 10px; 
+    cursor: pointer;
+}
+.footer {
+    grid-area: footer;
+    background: #572020;
+    color: white;
+    font-size:15px;
+    text-align: center;
+}

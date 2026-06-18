@@ -1,0 +1,116 @@
+body{
+ margin: 0px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 150px 600px 1fr;
+    grid-template-rows: 90px 300px 1fr 160px;
+    grid-template-areas:
+        "sidebar header menu"
+        "main main main"
+        "main main main"
+        "footer footer footer";
+    height: 105vh;
+}
+
+
+/*headder*/
+.sidebar {
+    grid-area: sidebar;
+    background: #572020;
+    padding-left: 40px;
+    justify-content: flex-end;
+}
+.logotipo {
+    width: 90px;
+    height: 90px;
+}
+.header {
+    grid-area: header;
+    background: #572020;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;           
+    padding: 20px 50px 30px;
+}
+.menu {
+    grid-area: menu;
+    background: #572020;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    gap: 50px;
+}
+.nome, .inicio, .sobre2, .cardapio3 {
+    font-size: 35px;                 
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;                 
+}
+
+.inicio:hover, .sobre2:hover, .cardapio3:hover {                
+    color: #ecbe5b               
+}
+
+.contato4 {
+    color:white;
+    font-size: 35px;
+    width: max-content;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contato4:hover{
+        color: #ecbe5b    
+}
+.h1{
+    color: rgb(0, 0, 0);
+}
+.main{
+    grid-area: main;
+    font-size: 30px;
+    background: rgb(255, 229, 229);
+    color: rgb(0, 0, 0);
+    text-align: center;
+
+    
+    background-image: url('../img/postejapones.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: auto 800px;    
+
+    
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.texto{
+    padding-top: 250px;
+}
+/******* botão ************/
+.config {
+    width: 200px;
+    transition: transform 0.15s ease;
+    height: 40px;
+    border-radius: 8px;
+    background-color:darkgray;
+}
+.linkconfig {
+    font-size:20px;
+    color:black;
+    text-decoration: none;
+}
+.config:hover{
+        transform: translateY(-4px);
+}
+
+.footer {
+    grid-area: footer;
+    background: #572020;
+    color: white;
+    font-size:15px;
+    text-align: center;
+}
